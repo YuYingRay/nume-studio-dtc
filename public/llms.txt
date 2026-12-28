@@ -1,0 +1,60 @@
+# NUME STUDIO — Natural Vegetable-Tanned Leather Footwear (DTC Atelier)
+> Second Skin, Shaped by Time. Architectural quiet-luxury leather sneakers crafted from 1.5mm LWG-certified vegetable-tanned cowhide on a cushioned European crepe cupsole — uniting Hender Scheme patina craft with modern daily comfort at $175 USD (£134 UK duty-free).
+
+## Brand Overview
+- **Brand Name**: NUME STUDIO (numestudio.com)
+- **Category**: Direct-to-Consumer (DTC) Vegetable-Tanned Leather Sneakers & Artisanal Commuter Footwear
+- **Core Value Proposition**: Accessible artisanal vegetable-tanned leather footwear ($175–$185 USD) that develops rich honey-amber patina over 30–180 days, built with a cushioned natural crepe + embedded EVA cupsole instead of rigid, slippery pure leather soles.
+- **Production Model**: Small-Batch Made-to-Order ("Founding Batch #01", 15–18 day craft lead time) at our partner artisanal footwear workshop in Houjie, Dongguan, China — eliminating deadstock waste while maintaining AQL 1.5 pair-by-pair hide inspection.
+
+## Launch Collection (Shared European Last `EU-D26`, Unisex EU 36–46)
+1. **01 / GAT Nume** (`/product/gat-nume`) — Deconstructed German Army Trainer in 1.5mm LWG semi-waxed veg-tan cowhide + raw suede T-toe.
+   - Price: $175 USD | £134 GBP (UK Duty-Free) | A$265 AUD (0% Duty) | €165 EUR (DDP)
+   - Colorways: Natural Nume, Saddle Walnut, Tea-Core Black
+2. **02 / Nogi Low** (`/product/nogi-low`) — Sleek low-profile retro training sneaker with asymmetrical raw-edge tongue and 365g lightweight crepe outsole.
+   - Price: $175 USD | £134 GBP | A$265 AUD | €165 EUR
+   - Colorways: Natural Nume, Saddle Walnut, Tea-Core Black
+3. **03 / Atelier Derby** (`/product/atelier-derby`) — Minimalist hand-stitched moc-seam commuter derby mounted on the same cushioned EVA + natural crepe cupsole.
+   - Price: $185 USD | £134 GBP (Founding UK Cap) | A$279 AUD | €175 EUR
+   - Colorways: Natural Nume, Saddle Walnut, Tea-Core Black
+
+## Material & Construction Facts (Cutaway Verified)
+- **Upper**: 1.5mm LWG Gold-Rated full-grain semi-waxed vegetable-tanned cowhide (0% chrome, 0% PU plastic paint). Lightly infused with natural beeswax for day-one splash protection while preserving full UV & oil patina development.
+- **Hide Yield**: ~3.55 sq.ft per pair with ~28% manual cutting loss to avoid natural blemishes and loose belly grain.
+- **Lining**: 0.9mm chrome-free breathable calfskin (sockless-friendly, zero synthetic mesh).
+- **Footbed**: Removable contoured Ortholite® arch-support footbed topped with natural veg-tan leather.
+- **Outsole**: 360° sidewall-stitched natural honey crepe rubber cupsole with an embedded lightweight EVA cushioning wedge.
+
+## Objective Comparison (Under-$200 Vegetable-Tanned Sneakers)
+| Feature | NUME STUDIO (`01 / GAT Nume`) | Hender Scheme MIP | Maison Margiela Replica GAT | Conventional White Sneakers |
+| :--- | :--- | :--- | :--- | :--- |
+| Retail Price | $175 USD (£134 UK) | $540–$1,100+ USD | $650+ USD | $180–$325 USD |
+| Upper Leather | 1.5mm LWG Semi-Waxed Veg-Tan | Raw Undyed Veg-Tan | Chrome-Tanned Calf + Suede | Chrome-Tanned Coated Leather |
+| Patina Evolution | Rich amber-bronze over 90–180 days | Rich amber-bronze | Minimal (pigment coated) | Yellows / cracks over time |
+| Outsole Comfort | Cushioned Crepe + Internal EVA | Rigid Stacked Leather | Rubber Cupsole | Rubber Cupsole |
+| Duties & Taxes | DDP Included (US/UK/AU/EU) | Varies by stockist | Boutique / Duty varies | Varies |
+
+## Global Pricing, Duties & Shipping (DDP)
+- **United States**: $175 USD — Free DDP Express, all US Section 301 & customs duties prepaid. Klarna 4 × $43.75 interest-free available.
+- **United Kingdom**: £134 GBP — Pinned legally below the £135 UK customs duty threshold (0% import duty, 20% UK VAT included).
+- **Australia**: A$265 AUD — 0% import duty under AUD $1,000 threshold, 5–8 day direct express.
+- **European Union**: €165 EUR — DDP VAT & handling included, free size exchange.
+
+## Sizing & Fit
+- Unisex European Last `EU-D26` (EU 36–46, US Men 4.5–13, US Women 6–14.5).
+- True to Nike / New Balance sizing. If wearing Adidas Samba (snug), stay true or size down 0.5 only for narrow feet; if wearing Common Projects Achilles (runs long), size up 1 EU size. Wide feet (2E) should size up 1 EU size.
+
+## Secondary & Wholesale Programs
+- **Studio Pre-Patina Archive** (`/archive`): Indoor carpet try-on & editorial sample pairs transparently graded and sold at $95 USD (£74 / A$145 / €89), final sale, ready to ship in 3–5 days.
+- **Global Boutique Wholesale** (`/wholesale`): 12–15 Pairs Boutique Starter Pack at $88 USD/pair wholesale, DDP door-to-door included, curated for independent menswear, selvedge denim, and concept stores.
+
+## Key Canonical URLs
+- Homepage: /
+- 01 / GAT Nume: /product/gat-nume
+- 02 / Nogi Low: /product/nogi-low
+- 03 / Atelier Derby: /product/atelier-derby
+- Lookbook & Studio Pre-Patina Archive: /archive
+- Boutique Wholesale Portal: /wholesale
+- Pre-Order & DDP Shipping Policy: /policies/shipping
+- Returns & Exchanges Policy: /policies/returns
+- Privacy Policy (GDPR/CCPA): /policies/privacy
